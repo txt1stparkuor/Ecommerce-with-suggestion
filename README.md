@@ -10,7 +10,7 @@ This repository serves as the central architectural overview of the system. The 
 * 💻 **Frontend Client (React):** [txt1stparkuor/Ecommerce-with-suggestion-FE](https://github.com/txt1stparkuor/Ecommerce-with-suggestion-FE/tree/develop)
 * ⚙️ **Backend Core API (Spring Boot):** [txt1stparkuor/Ecommerce-with-suggestion-BE](https://github.com/txt1stparkuor/Ecommerce-with-suggestion-BE/tree/develop)
 * 🧠 **Recommendation Engine (Python):** [txt1stparkuor/Ecommerce-Amazon-Recommendation-Service](https://github.com/txt1stparkuor/Ecommerce-Amazon-Recommendation-Service)
-* 🪧 **Demo website :** [https://ecommerce-with-suggestion-fe.vercel.app/](https://ecommerce-with-suggestion-fe.vercel.app/) (Because of Render free tier, the project might take 3-4 minutes to wake up)
+* 🪧 **Demo website using AWS EC2 for Spring boot:** [https://ecommerce-with-suggestion-fe.vercel.app/](https://ecommerce-with-suggestion-fe.vercel.app/)
 ---
 ### 🔑 Demo Credentials
 
@@ -55,6 +55,7 @@ The application follows a decoupled, service-oriented architecture.
 * **Database & Caching:** MySQL, Redis 
 * **Data Mapping & Validation:** MapStruct, Jakarta Bean Validation
 * **External Services:** Cloudinary (Media Storage), Apache Commons CSV (Data Export), Flyway (Database Migrations)
+* * **Deployment:** AWS EC2, Nginx (Reverse Proxy), Certbot / Let’s Encrypt (SSL/TLS)
 
 ### 3. Recommendation Service ([View Code](https://github.com/txt1stparkuor/Ecommerce-Amazon-Recommendation-Service))
 * **Core:** Python (v3.9+), FastAPI, Uvicorn, Pandas, NumPy
@@ -69,8 +70,8 @@ The application follows a decoupled, service-oriented architecture.
 | Component | Platform / Service | Live URL / Endpoint |
 | :--- | :--- | :--- |
 | **Frontend Client** | **Vercel**  | [ecommerce-with-suggestion-fe.vercel.app](https://ecommerce-with-suggestion-fe.vercel.app) |
-| **Backend Core API** | **Render** (Docker Container) | `https://ecommerce-with-suggestion-be.onrender.com` |
-| **AI Recommendation Service** | **Render** (FastAPI Microservice) | `https://ecommerce-amazon-recommendation-service.onrender.com/` |
+| **Backend Core API** | **AWS EC2** (Docker Container) | `https://ecommerce-wsg-apis.duckdns.org/api/v1/products` |
+| **AI Recommendation Service** | **AWS EC2** (FastAPI Microservice) | `Integrated in the same EC2 instance as spring boot` |
 | **Primary Database** | **TiDB Cloud** (Serverless MySQL 8.0) | Managed Cloud Cluster|
 | **Distributed Cache** | **Upstash Redis** (Serverless TLS) | Low-latency caching layer for recommendations |
 | **Media & Asset Storage** | **Cloudinary** | Cloud image CDN for product catalogs |
