@@ -55,7 +55,7 @@ The application follows a decoupled, service-oriented architecture.
 * **Database & Caching:** MySQL, Redis 
 * **Data Mapping & Validation:** MapStruct, Jakarta Bean Validation
 * **External Services:** Cloudinary (Media Storage), Apache Commons CSV (Data Export), Flyway (Database Migrations)
-* * **Deployment:** AWS EC2, Nginx (Reverse Proxy), Certbot / Let’s Encrypt (SSL/TLS)
+* **Deployment:** AWS EC2, Nginx (Reverse Proxy), Certbot / Let’s Encrypt (SSL/TLS)
 
 ### 3. Recommendation Service ([View Code](https://github.com/txt1stparkuor/Ecommerce-Amazon-Recommendation-Service))
 * **Core:** Python (v3.9+), FastAPI, Uvicorn, Pandas, NumPy
